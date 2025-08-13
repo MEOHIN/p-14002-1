@@ -26,15 +26,19 @@ class AppConfig(
     companion object {
         private lateinit var environment: Environment
 
+        @JvmStatic  // @JvmStatic을 사용하면 Java 코드에서 AppConfig.isDev()와 같은 형태로 더 자연스럽게 호출할 수 있
         val isDev: Boolean
             get() = environment.matchesProfiles("dev")
 
+        @JvmStatic
         val isTest: Boolean
             get() = !environment.matchesProfiles("test")
 
+        @JvmStatic
         val isProd: Boolean
             get() = environment.matchesProfiles("prod")
 
+        @JvmStatic
         val isNotProd: Boolean
             get() = !isProd
     }
