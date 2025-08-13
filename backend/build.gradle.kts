@@ -3,6 +3,7 @@ plugins {
     id("org.springframework.boot") version "3.5.4"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("jvm") version "1.9.25"
+    kotlin("plugin.spring") version "1.9.25"    // 스프링부트는 자바에 최적화돼있어서, 코틀린에 조금 맞지 않는 부분들을 자동으로 패치해준다.
 }
 
 group = "com"
